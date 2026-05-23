@@ -1,0 +1,52 @@
+<html>
+<head>
+<title>Calculator</title>
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+
+<div class="calculator">
+    <h1 style="color:skyblue;"> CALCULATOR</h1>
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+        <button class="clear" onclick="resetscreen(); playSound()">C</button>
+        <button onclick="addvalue('('); playSound()">(</button>
+        <button onclick="addvalue(')'); playSound()">)</button>
+        <button onclick="addvalue('/'); playSound()">/</button>
+
+        <button onclick="addvalue('7'); playSound()">7</button>
+        <button onclick="addvalue('8'); playSound()">8</button>
+        <button onclick="addvalue('9'); playSound()">9</button>
+        <button onclick="addvalue('*'); playSound()">*</button>
+
+        <button onclick="addvalue('4'); playSound()">4</button>
+        <button onclick="addvalue('5'); playSound()">5</button>
+        <button onclick="addvalue('6'); playSound()">6</button>
+        <button onclick="addvalue('-'); playSound()">-</button>
+
+        <button onclick="addvalue('1'); playSound()">1</button>
+        <button onclick="addvalue('2'); playSound()">2</button>
+        <button onclick="addvalue('3'); playSound()">3</button>
+        <button onclick="addvalue('+'); playSound()">+</button>
+
+        <button onclick="addvalue('0'); playSound()">0</button>
+        <button onclick="addvalue('.'); playSound()">.</button>
+        <button onclick="removeLast(); playSound()" class="remove">⌫</button>
+		<button onclick="getresult(); playSound()" class="equal">=</button>
+    </div>
+	<div id="history">
+    <h3>History</h3>
+
+    <div id="history-list"></div>
+    </div>
+<button onclick="clearHistory()">Clear History</button>	
+</div>
+<script src="script.js"></script>
+</body>
+</html> 
